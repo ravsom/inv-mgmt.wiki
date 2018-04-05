@@ -1,1 +1,4 @@
-Welcome to the inv-mgmt wiki!
+Invoice Management system
+* Sales
+* Purchase
+* Balance
